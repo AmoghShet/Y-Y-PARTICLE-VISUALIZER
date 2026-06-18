@@ -1,6 +1,6 @@
 # Young & You Visualizer
 
-Offline generative audiovisual renderer for [`Mo - Young & You [Official Visualizer]]`](https://www.youtube.com/watch?v=evnB3F6tx_g)
+Offline generative audiovisual renderer for [`Mo - Young & You [Official Visualizer]`](https://www.youtube.com/watch?v=evnB3F6tx_g)
 
 This repository is a Python-based frame renderer, not a realtime visualizer. It analyzes separated audio stems, extracts a particle cloud from the album-art face, simulates that cloud against stem-derived control signals, renders a supersampled PNG sequence, and muxes the result with a stereo mixdown.
 
